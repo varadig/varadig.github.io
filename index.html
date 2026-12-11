@@ -82,13 +82,18 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:15px}
   .meta{flex-direction:row;flex-wrap:wrap;gap:4px 18px}
   header.top{padding-top:36px}
 }
-.toc{display:none}
-/* below this width the 900px column leaves no room for the side menu */
+.toc a{color:var(--muted);text-decoration:none;font:13px/1.4 var(--font-mono)}
+.toc a:hover{color:var(--ink)}
+.toc a[aria-current]{border-color:var(--accent);color:var(--accent);font-weight:500}
+/* below this width the 900px column leaves no room for a side menu */
+@media (max-width:1199px){
+  .toc{position:sticky;top:0;z-index:1;display:flex;overflow-x:auto;scrollbar-width:none;background:var(--bg);border-bottom:1px solid var(--line)}
+  .toc a{flex:none;padding:12px;border-bottom:2px solid transparent;white-space:nowrap}
+  section,footer{scroll-margin-top:46px}
+}
 @media (min-width:1200px){
-  .toc{display:block;position:fixed;top:50%;transform:translateY(-50%);left:max(12px,calc(50% - 640px));width:150px}
-  .toc a{display:block;padding:6px 12px;border-left:2px solid var(--line);color:var(--muted);text-decoration:none;font:13px/1.4 var(--font-mono)}
-  .toc a:hover{color:var(--ink)}
-  .toc a[aria-current]{border-left-color:var(--accent);color:var(--accent);font-weight:500}
+  .toc{position:fixed;top:50%;transform:translateY(-50%);left:max(12px,calc(50% - 640px));width:150px}
+  .toc a{display:block;padding:6px 12px;border-left:2px solid var(--line)}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -115,6 +120,7 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:15px}
   <p class="lead">I take features from specification to live and build the systems other developers rely on: gameplay, UI architecture, SDK integrations and tooling. 18+ years in software, 6+ of them in game development, most recently on a live merge game for iOS and Android. C# is my main language, but I work productively in whatever language a project needs, and I care about clean, object-oriented code backed by automated tests. I also work daily with agentic AI development workflows.</p>
   <div class="cta">
     <a class="btn primary" href="https://www.linkedin.com/in/varadig/">LinkedIn profile</a>
+    <a class="btn" href="https://github.com/varadig">GitHub profile</a>
     <a class="btn" href="#projects">See projects</a>
     <button class="btn" id="copyMail" type="button" data-mail="varadi.gabor@icloud.com">Copy email</button>
   </div>
@@ -309,6 +315,7 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:15px}
   <div class="contact">
     <span>varadi.gabor@icloud.com</span>
     <a href="https://www.linkedin.com/in/varadig/">linkedin.com/in/varadig</a>
+    <a href="https://github.com/varadig">github.com/varadig</a>
   </div>
 </footer>
 
@@ -316,6 +323,7 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:15px}
 <script>
 (function(){
   var links=[].slice.call(document.querySelectorAll('.toc a[href^="#"]'));
+  var shown=null;
   function spy(){
     var current=null;
     links.forEach(function(a){
@@ -326,6 +334,12 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:15px}
     links.forEach(function(a){
       if(a===current) a.setAttribute('aria-current','location'); else a.removeAttribute('aria-current');
     });
+    // only on change, so it does not fight a manual swipe of the menu
+    if(current!==shown){
+      shown=current;
+      var nav=document.querySelector('.toc');
+      nav.scrollLeft=current?current.offsetLeft-(nav.clientWidth-current.offsetWidth)/2:0;
+    }
   }
   window.addEventListener('scroll',spy,{passive:true});
   window.addEventListener('resize',spy);
