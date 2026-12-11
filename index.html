@@ -82,10 +82,29 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:15px}
   .meta{flex-direction:row;flex-wrap:wrap;gap:4px 18px}
   header.top{padding-top:36px}
 }
+.toc{display:none}
+/* below this width the 900px column leaves no room for the side menu */
+@media (min-width:1200px){
+  .toc{display:block;position:fixed;top:50%;transform:translateY(-50%);left:max(12px,calc(50% - 640px));width:150px}
+  .toc a{display:block;padding:6px 12px;border-left:2px solid var(--line);color:var(--muted);text-decoration:none;font:13px/1.4 var(--font-mono)}
+  .toc a:hover{color:var(--ink)}
+  .toc a[aria-current]{border-left-color:var(--accent);color:var(--accent);font-weight:500}
+}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<nav class="toc" aria-label="Table of contents">
+  <a href="#projects">Game projects</a>
+  <a href="#freelance">Freelance</a>
+  <a href="#ai">Agentic AI</a>
+  <a href="#other">Other projects</a>
+  <a href="#earlier">Earlier work</a>
+  <a href="#skills">Skills</a>
+  <a href="#outside">Outside work</a>
+  <a href="#contact">Contact</a>
+  <a href="https://github.com/varadig">GitHub &#8599;</a>
+</nav>
 <div class="wrap">
 
 <header class="top">
@@ -284,7 +303,7 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:15px}
   </ul>
 </section>
 
-<footer>
+<footer id="contact">
   <h2 style="font-size:22px">Get in touch</h2>
   <p style="margin:6px 0 16px">Looking for Senior Unity / C# Game Developer, Senior Software Engineer and platform, SDK or tools roles, ideally fully remote with an international team.</p>
   <div class="contact">
@@ -295,6 +314,23 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:15px}
 
 </div>
 <script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.toc a[href^="#"]'));
+  function spy(){
+    var current=null;
+    links.forEach(function(a){
+      if(document.querySelector(a.hash).getBoundingClientRect().top<=window.innerHeight*0.3) current=a;
+    });
+    // the last sections are too short to ever reach the threshold
+    if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2) current=links[links.length-1];
+    links.forEach(function(a){
+      if(a===current) a.setAttribute('aria-current','location'); else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll',spy,{passive:true});
+  window.addEventListener('resize',spy);
+  spy();
+})();
 (function(){
   var b=document.getElementById('copyMail');
   if(!b) return;
