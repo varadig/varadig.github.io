@@ -102,9 +102,9 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:15px}
 <body>
 <nav class="toc" aria-label="Table of contents">
   <a href="#projects">Game projects</a>
+  <a href="#jobwatch">jobwatch</a>
   <a href="#freelance">Freelance</a>
-  <a href="#ai">Agentic AI</a>
-  <a href="#other">Other projects</a>
+    <a href="#other">Other projects</a>
   <a href="#earlier">Earlier work</a>
   <a href="#skills">Skills</a>
   <a href="#outside">Outside work</a>
@@ -114,11 +114,11 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:15px}
 <div class="wrap">
 
 <header class="top">
-  <p class="kicker">PORTFOLIO &middot; GAME DEVELOPMENT &middot; HUNGARY, OPEN TO REMOTE</p>
+  <p class="kicker">PORTFOLIO &middot; UNITY / C# &middot; HUNGARY (CET) &middot; REMOTE, FULL-TIME OR CONTRACT</p>
   <img src="portrait.jpg" alt="Gábor Váradi" width="140" height="140" style="border-radius:50%;object-fit:cover;display:block;margin:0 0 20px">
   <h1>Gábor Váradi</h1>
-  <p class="role">Senior Unity / C# Game Developer | Senior Software Engineer</p>
-  <p class="lead">I take features from specification to live and build the systems other developers rely on: gameplay, UI architecture, SDK integrations and tooling. 18+ years in software, 6+ of them in game development, most recently on a live merge game for iOS and Android. C# is my main language, but I work productively in whatever language a project needs, and I care about clean, object-oriented code backed by automated tests. I also work daily with agentic AI development workflows.</p>
+  <p class="role">Senior Unity / C# Engineer &middot; UI architecture, tools &amp; SDK integration</p>
+  <p class="lead">I take features from specification to live and build the systems other developers rely on: UI architecture and data binding, SDK integrations and tooling. 15+ years in software, 6+ of them in shipped mobile games at Gameloft and Fortis Games. At Gameloft, the binding layer I built between C++ game logic and the UI cut UI development time to one third. I use agentic AI in production and treat its output like any other code: reviewed, tested and profiled before it ships.</p>
   <div class="cta">
     <a class="btn primary" href="https://www.linkedin.com/in/varadig/" target="_blank" rel="noopener">LinkedIn profile</a>
     <a class="btn" href="https://github.com/varadig" target="_blank" rel="noopener">GitHub profile</a>
@@ -129,7 +129,7 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:15px}
 
 <section id="projects">
   <h2>Game projects</h2>
-  <p class="sub">Shipped work from the last six years in game development. Earlier in my career I worked extensively on free online games and casino games.</p>
+  <p class="sub">Shipped, live mobile games from the last six years.</p>
 
   <article class="proj">
     <div class="meta">
@@ -146,17 +146,13 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:15px}
       <strong>What I did:</strong> owned features end to end in small cross-functional pods, from spec to live, working directly with designers and producers.<br>
       <strong>Result:</strong> features shipped consistently on schedule.</p>
       <ul>
-        <li>Delivered a wide range of gameplay features</li>
-        <li>Built camera management with advanced input handling: pan, zoom, pinch and drag</li>
-        <li>Made most features configurable through ScriptableObjects, so non-programmers could set up and tune them without taking developer time or stalling development</li>
-        <li>Built a cheat menu with a hotkey system for debugging and QA</li>
-        <li>Built, maintained and extended the UI system and internal tooling</li>
-        <li>Integrated and operated audio (Wwise), interstitial ads, analytics and local notifications</li>
-        <li>Investigated and fixed client- and server-side bugs</li>
-        <li>Profiled and optimized performance</li>
-        <li>Reviewed other developers' code on GitHub as part of daily work</li>
-        <li>Helped and coordinated other developers</li>
-        <li>Handled complex tasks with agentic AI orchestration</li>
+        <li><strong>Designer-driven features:</strong> made most features configurable through ScriptableObjects, so designers set up and tuned them without developer time</li>
+        <li><strong>Camera &amp; touch input:</strong> pan, zoom, pinch and drag</li>
+        <li><strong>Cross-cutting systems:</strong> evolved the UI architecture and internal tooling while the game was live</li>
+        <li><strong>SDK integration:</strong> audio (Wwise), interstitial ads, analytics and local notifications</li>
+        <li><strong>Quality:</strong> cheat menu with hotkeys for debugging and QA, performance profiling and optimization, client- and server-side bug fixing</li>
+        <li><strong>Team:</strong> daily code review on GitHub, helped and coordinated other developers</li>
+        <li><strong>Agentic AI in production:</strong> Claude Code with MCP integrations (Unity, Datadog) and an in-house Node.js orchestration package; AI-generated changes reviewed and tested before merge</li>
       </ul>
       <ul class="tags"><li>Unity</li><li>C#</li><li>Wwise</li><li>Ads &amp; analytics</li><li>Profiling</li><li>Tooling</li><li>Input handling</li><li>ScriptableObjects</li><li>Code review</li></ul>
       <div class="links">
@@ -215,15 +211,37 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:15px}
 
 <section id="freelance">
   <h2>Freelance: from idea to shipped product</h2>
-  <p class="sub">Independent consultant, 2008 &ndash; 2020, with around 8&ndash;10 clients who were happy to keep working with me.</p>
+  <p class="sub">Independent consultant, 2008 &ndash; 2020, with 8&ndash;10 clients, including long-term ones (KIT&Aacute;R, 2017 &ndash; present).</p>
   <p style="max-width:62ch;margin:0">I take a client's idea, look at it with a professional eye, turn it into a technical specification and build it from the ground up to completion.</p>
 </section>
 
-<section id="ai">
-  <h2>Agentic AI development</h2>
-  <p class="sub">Not new to me. I have used these workflows in a production environment.</p>
+<section id="jobwatch">
+  <h2>Case study: jobwatch</h2>
+  <p class="sub">An open-source, self-hosted job-search platform I built and use every day. It shows how I work with AI: as a tool I direct and check, not a replacement for engineering judgment.</p>
+  <article class="proj">
+    <div class="meta">
+      <span><b>Role</b>Author</span>
+      <span><b>Year</b>2026</span>
+      <span><b>Stack</b>Python, LLM APIs, Caddy, systemd</span>
+      <span><b>Code</b>Public on GitHub</span>
+    </div>
+    <div>
+      <h3>jobwatch</h3>
+      <p><strong>Problem:</strong> postings are scattered across dozens of boards, and every application needs a tailored CV.<br>
+      <strong>What I built:</strong> a web app that collects postings from 20 sources (job boards, ATS APIs, RSS, e-mail), scores them, sends push and e-mail alerts, and generates a tailored CV and cover letter for each posting with an LLM.<br>
+      <strong>Result:</strong> a daily tool with a hosted multi-user mode, about 9,000 lines of Python and 160+ automated tests.</p>
+      <ul>
+        <li><strong>LLM integration:</strong> Claude and DeepSeek with automatic fallback, structured JSON output against a schema, token and timing logs for every call</li>
+        <li><strong>Architecture:</strong> layered (controllers, views, services, sources, repositories); a new job source is one class</li>
+        <li><strong>Multi-user hosting:</strong> a gateway with one isolated worker process per user, e-mail login codes, HTTPS deploy with Caddy and systemd</li>
+        <li><strong>How AI was used:</strong> built with Claude Code as an agentic workflow. I set the architecture and rules, review every change, and keep behaviour covered by tests</li>
+      </ul>
+      <ul class="tags"><li>Python</li><li>LLM APIs</li><li>Agentic AI</li><li>Testing</li><li>Deployment</li></ul>
+      <div class="links"><a href="https://github.com/varadig/jobwatch" target="_blank" rel="noopener">Source on GitHub</a></div>
+    </div>
+  </article>
   <div class="ai">
-    <p style="margin:0">Tools and workflows I work with:</p>
+    <p style="margin:0">Agentic AI tools I use in production:</p>
     <ul>
       <li>Claude Code, OpenAI Codex and GitHub Copilot</li>
       <li>MCP integrations (Unity, Datadog and others)</li>
@@ -313,10 +331,11 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:15px}
 <section id="skills">
   <h2>Technical skills</h2>
   <div class="skills" style="margin-top:20px">
-    <div><h3>Languages</h3><ul><li>C# (primary), .NET, Unity</li><li>C++ (some)</li><li>TypeScript / JavaScript / Node.js</li><li>Python</li><li>Swift (some), Haxe</li></ul></div>
+    <div><h3>Languages</h3><ul><li>C# (primary), .NET, Unity</li><li>C++</li><li>TypeScript / JavaScript / Node.js</li><li>Python</li><li>Swift</li></ul></div>
     <div><h3>Game systems</h3><ul><li>Gameplay systems</li><li>UI architecture</li><li>Data binding between game logic and UI</li><li>Audio integration (Wwise)</li><li>Ads and analytics SDKs</li><li>Local notifications</li></ul></div>
     <div><h3>Engineering</h3><ul><li>Clean code, object-oriented design</li><li>MVC / MVVM</li><li>Test automation</li><li>Internal tooling, custom editors</li><li>CI/CD, Git</li><li>Performance profiling</li><li>Full-stack development</li></ul></div>
     <div><h3>Platforms</h3><ul><li>iOS, Android</li><li>macOS, PC</li><li>AR/VR</li></ul></div>
+    <div><h3>AI-assisted development</h3><ul><li>Claude Code, Codex, Copilot</li><li>MCP integrations</li><li>LLM APIs (Claude, DeepSeek)</li><li>Reviewing and testing AI-generated code</li></ul></div>
   </div>
 </section>
 
@@ -331,7 +350,7 @@ footer{padding:36px 0 56px;color:var(--muted);font-size:15px}
 
 <footer id="contact">
   <h2 style="font-size:22px">Get in touch</h2>
-  <p style="margin:6px 0 16px">Looking for Senior Unity / C# Game Developer, Senior Software Engineer and platform, SDK or tools roles, ideally fully remote with an international team.</p>
+  <p style="margin:6px 0 16px">Looking for Senior Unity / C# and Senior Software Engineer (C# / .NET) roles, including tools, SDK and platform work, in games and beyond. Fully remote, full-time or contract, CET time zone.</p>
   <div class="contact">
     <span>varadi.gabor@icloud.com</span>
     <a href="https://www.linkedin.com/in/varadig/" target="_blank" rel="noopener">linkedin.com/in/varadig</a>
