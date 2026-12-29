@@ -3,12 +3,12 @@
 @font-face{font-family:Inter;font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/inter-symbols.woff2) format("woff2");unicode-range:U+2153,U+2190,U+2192,U+2197}
 
 :root{
-  --background:#FAF8F1;--surface:#FFFDF8;--text-primary:#24231F;--text-secondary:#545650;--text-muted:#676B62;
-  --accent:#245C35;--accent-hover:#194529;--border:#D8D8CD;
+  --background:#141817;--surface:#1B211E;--surface-hover:#232C26;--text-primary:#F7EFDE;--text-secondary:#CDCFC6;--text-muted:#A0ADA3;
+  --accent:#A5CFA0;--accent-hover:#BDDFB8;--border:#39453C;--button-text:#142017;
   --radius-button:8px;--radius-image:16px;--radius-card:16px;
   --content-width:1440px;--gutter:clamp(20px,3.75vw,56px);--header:72px;
   --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;--space-9:96px;--space-10:128px;
-  color-scheme:light;
+  color-scheme:dark;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header) + 16px);-webkit-text-size-adjust:100%}
@@ -37,18 +37,18 @@ a:hover{color:var(--accent-hover)}
 h1{font-size:clamp(3rem,6.4vw,6.5rem);font-weight:780;line-height:1.02;letter-spacing:-.055em}
 .hero h1{white-space:nowrap;margin-bottom:var(--space-4)}
 .title{font-size:clamp(1.25rem,2.25vw,2.125rem);font-weight:450;letter-spacing:-.012em;line-height:1.35;margin-bottom:var(--space-4)}
-.hero .lead{font-size:clamp(1.0625rem,1.85vw,1.75rem);line-height:1.4;color:var(--text-secondary);max-width:33ch;margin-bottom:clamp(24px,2.8vw,40px)}
+.hero .lead{font-size:clamp(1.0625rem,1.85vw,1.75rem);line-height:1.4;max-width:33ch;margin-bottom:clamp(24px,2.8vw,40px)}
 .actions{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-4) var(--space-6)}
 .button{display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);min-height:54px;padding:0 var(--space-6);border:1px solid var(--border);border-radius:var(--radius-button);background:transparent;color:var(--text-primary);font:600 1.0625rem/1 Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background-color .18s,border-color .18s,color .18s}
-.button:hover{border-color:var(--accent);color:var(--accent-hover)}
-.button.primary{min-width:220px;background:var(--accent);border-color:var(--accent);color:#fff;font-size:clamp(1.0625rem,1.5vw,1.375rem)}
-.button.primary:hover{background:var(--accent-hover);color:#fff}
+.button:hover{border-color:var(--accent);background:var(--surface-hover);color:var(--accent-hover)}
+.button.primary{min-width:220px;background:var(--accent);border-color:var(--accent);color:var(--button-text);font-size:clamp(1.0625rem,1.5vw,1.375rem)}
+.button.primary:hover{background:var(--accent-hover);color:var(--button-text)}
 .textlink{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:600;text-decoration:underline;text-underline-offset:6px}
-.hero .textlink{font-size:clamp(1.0625rem,1.45vw,1.375rem)}
+.hero .textlink{font-size:clamp(1.0625rem,1.45vw,1.375rem);color:var(--text-primary);text-decoration-color:var(--accent);text-decoration-thickness:2px}
 .hero-art{position:relative;isolation:isolate}
 .hero-art::before{content:"";position:absolute;inset:0;z-index:-1;
-  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='42'%3E%3Cpath d='M0 0L72 42M72 0L0 42' stroke='%23245C35' stroke-opacity='.17' stroke-dasharray='3 4' fill='none'/%3E%3C/svg%3E");
-  -webkit-mask-image:radial-gradient(closest-side,#000 55%,transparent);mask-image:radial-gradient(closest-side,#000 55%,transparent)}
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='42'%3E%3Cpath d='M0 0L72 42M72 0L0 42' stroke='%23A5CFA0' stroke-opacity='.3' stroke-dasharray='3 4' fill='none'/%3E%3C/svg%3E");
+  -webkit-mask-image:radial-gradient(closest-side,#000 70%,transparent);mask-image:radial-gradient(closest-side,#000 70%,transparent)}
 .hero-art img{width:100%}
 
 .metrics{display:grid;grid-template-columns:1fr 1.3fr 1.3fr;list-style:none;padding:var(--space-5) 0;border-block:1px solid var(--border)}
@@ -59,7 +59,7 @@ h1{font-size:clamp(3rem,6.4vw,6.5rem);font-weight:780;line-height:1.02;letter-sp
 .metrics span{font-size:clamp(.875rem,1.15vw,1.1875rem);line-height:1.35}
 
 .section{padding-block:var(--space-9);border-bottom:1px solid var(--border)}
-.section.first{padding-top:var(--space-7)}
+.section.first{padding-top:var(--space-6)}
 .section:last-of-type{border-bottom:0}
 h2{font-size:clamp(2rem,3.2vw,3rem);font-weight:700;letter-spacing:-.035em;line-height:1.15;margin-bottom:var(--space-6)}
 h3{font-size:1.375rem;font-weight:700;letter-spacing:-.02em;line-height:1.3}
@@ -127,13 +127,13 @@ details img{width:min(100%,480px);border-radius:var(--radius-image)}
 .gallery img{width:100%;transition:transform .22s}
 .gallery a:hover img{transform:scale(1.02)}
 
-.lightbox{width:100%;height:100%;max-width:100%;max-height:100%;margin:0;padding:var(--space-4);border:0;background:rgba(24,23,20,.96);color:#fff}
+.lightbox{width:100%;height:100%;max-width:100%;max-height:100%;margin:0;padding:var(--space-4);border:0;background:rgba(20,24,23,.97);color:var(--text-primary)}
 .lightbox[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:var(--space-3)}
 .lightbox img{width:100%;height:100%;object-fit:contain;touch-action:pan-y pinch-zoom}
 .lightbox p{text-align:center;font-size:.9375rem}
 .lightbox div{display:flex;justify-content:space-between;gap:var(--space-3)}
-.lightbox button{min-width:48px;min-height:48px;padding:0 var(--space-4);border:1px solid #77776e;border-radius:var(--radius-button);background:transparent;color:#fff;font:600 1rem Inter,system-ui,sans-serif;cursor:pointer}
-.lightbox button:focus-visible{outline-color:#fff}
+.lightbox button{min-width:48px;min-height:48px;padding:0 var(--space-4);border:1px solid var(--border);border-radius:var(--radius-button);background:var(--surface);color:var(--text-primary);font:600 1rem Inter,system-ui,sans-serif;cursor:pointer}
+.lightbox button:hover{background:var(--surface-hover);border-color:var(--accent)}
 .lightbox .close{justify-self:end}
 
 @media (max-width:1023px){
