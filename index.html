@@ -3,425 +3,112 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gábor Váradi Portfolio</title>
+<title>Gábor Váradi — Senior Software Engineer | C# &amp; Unity</title>
+<meta name="description" content="Senior Software Engineer (C# &amp; Unity) in Hungary, open to full-time remote roles. 15+ years in software; mobile games, UI systems and developer tools at Fortis Games and Gameloft.">
+<link rel="canonical" href="https://varadig.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gábor Váradi — Senior Software Engineer | C# &amp; Unity">
+<meta property="og:description" content="Senior Software Engineer (C# &amp; Unity) in Hungary, open to full-time remote roles. 15+ years in software; mobile games, UI systems and developer tools at Fortis Games and Gameloft.">
+<meta property="og:url" content="https://varadig.github.io/">
+<meta property="og:image" content="https://varadig.github.io/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FAF8F1">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#0e1714">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
-  /* layout: single reading column, project dossiers with a mono meta rail */
-  --bg:#f2f5f3; --surface:#ffffff; --ink:#0f1f1a; --muted:#51615a; --line:#d5ddd8;
-  --accent:#1b7a5a; --accent-ink:#ffffff; --tag:#e3efe9;
-  --font-display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
-  --font-body:'IBM Plex Sans','Segoe UI',system-ui,sans-serif;
-  --font-mono:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;
-  color-scheme:light;
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --bg:#0e1714; --surface:#15211d; --ink:#e8f0ec; --muted:#9bb0a7; --line:#27382f;
-    --accent:#4cc79a; --accent-ink:#06130d; --tag:#1d3029; color-scheme:dark;
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#0e1714; --surface:#15211d; --ink:#e8f0ec; --muted:#9bb0a7; --line:#27382f;
-  --accent:#4cc79a; --accent-ink:#06130d; --tag:#1d3029; color-scheme:dark;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:17px;line-height:1.6}
-a{color:var(--accent);text-underline-offset:3px}
-a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
-.wrap{max-width:900px;margin:0 auto;padding:0 20px}
-header.top{padding:56px 0 36px;border-bottom:1px solid var(--line)}
-.kicker{font-family:var(--font-mono);font-size:13px;color:var(--muted);letter-spacing:.04em;margin:0 0 14px}
-h1{font-family:var(--font-display);font-weight:700;font-size:clamp(38px,7vw,64px);line-height:1.05;margin:0 0 10px;text-wrap:balance}
-.role{font-family:var(--font-display);font-weight:500;font-size:clamp(19px,3vw,24px);color:var(--accent);margin:0 0 22px}
-.lead{max-width:62ch;margin:0 0 26px}
-.cta{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;font:500 15px var(--font-body);cursor:pointer}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.btn:hover{border-color:var(--accent)}
-section{padding:44px 0;border-bottom:1px solid var(--line)}
-section:last-of-type{border-bottom:0}
-h2{font-family:var(--font-display);font-weight:700;font-size:28px;margin:0 0 6px}
-.sub{color:var(--muted);margin:0 0 26px;max-width:62ch}
-.proj{display:grid;grid-template-columns:200px 1fr;gap:8px 28px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px;margin-bottom:18px}
-.meta{font-family:var(--font-mono);font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:6px}
-.meta b{display:block;color:var(--ink);font-weight:500}
-.proj h3{font-family:var(--font-display);font-size:22px;margin:0 0 4px;line-height:1.25}
-.proj .studio{color:var(--muted);margin:0 0 12px;font-size:15px}
-.proj ul{margin:10px 0 14px;padding-left:20px}
-.proj li{margin-bottom:4px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;padding:0;list-style:none}
-.tags li{margin:0;background:var(--tag);color:var(--ink);font:500 12.5px var(--font-mono);padding:3px 9px;border-radius:99px}
-.ttl{display:flex;align-items:center;gap:12px}
-.icon{width:48px;height:48px;border-radius:11px;flex:none}
-.shots{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:10px}
-.shots img{width:100%;height:auto;display:block;border-radius:8px;border:1px solid var(--line);background:var(--tag)}
-.credit{font:12.5px var(--font-mono);color:var(--muted);margin:4px 0 0}
-.links{display:flex;flex-wrap:wrap;gap:14px;font-weight:500}
-.small{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px}
-.card h3{font-family:var(--font-display);font-size:18px;margin:0 0 2px}
-.card .r{font:13px var(--font-mono);color:var(--muted);margin:0 0 8px}
-.card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;margin-bottom:12px}
-.card p{margin:0 0 10px;font-size:15.5px}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
-.skills h3{font:500 13px var(--font-mono);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
-.skills ul{margin:0;padding-left:18px}
-.ai{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:22px}
-.ai ul{margin:10px 0 0;padding-left:20px}
-footer{padding:36px 0 56px;color:var(--muted);font-size:15px}
-.contact{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
-@media (max-width:640px){
-  .proj{grid-template-columns:1fr;padding:18px}
-  .meta{flex-direction:row;flex-wrap:wrap;gap:4px 18px}
-  header.top{padding-top:36px}
-}
-.toc a{color:var(--muted);text-decoration:none;font:13px/1.4 var(--font-mono)}
-.toc a:hover{color:var(--ink)}
-.toc a[aria-current]{border-color:var(--accent);color:var(--accent);font-weight:500}
-/* below this width the 900px column leaves no room for a side menu */
-@media (max-width:1199px){
-  .toc{position:sticky;top:0;z-index:1;display:flex;overflow-x:auto;scrollbar-width:none;background:var(--bg);border-bottom:1px solid var(--line)}
-  .toc a{flex:none;padding:12px;border-bottom:2px solid transparent;white-space:nowrap}
-  section,footer{scroll-margin-top:46px}
-}
-@media (min-width:1200px){
-  .toc{position:fixed;top:50%;transform:translateY(-50%);left:max(12px,calc(50% - 640px));width:150px}
-  .toc a{display:block;padding:6px 12px;border-left:2px solid var(--line)}
-}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Gábor Váradi","jobTitle":"Senior Software Engineer","url":"https://varadig.github.io/","image":"https://varadig.github.io/portrait.jpg","sameAs":["https://www.linkedin.com/in/varadig/","https://github.com/varadig"],"knowsAbout":["C#","Unity","UI architecture","Developer tooling"]}</script>
+<script src="assets/site.js" defer></script>
 </head>
 <body>
-<nav class="toc" aria-label="Table of contents">
-  <a href="#projects">Game projects</a>
-  <a href="#jobwatch">Open source</a>
-  <a href="#freelance">Freelance</a>
-  <a href="#other">Other projects</a>
-  <a href="#earlier">Earlier work</a>
-  <a href="#skills">Skills</a>
-  <a href="#outside">Outside work</a>
-  <a href="#contact">Contact</a>
-  <a href="https://github.com/varadig" target="_blank" rel="noopener">GitHub &#8599;</a>
-</nav>
-<div class="wrap">
-
-<header class="top">
-  <p class="kicker">PORTFOLIO &middot; C# / UNITY &middot; HUNGARY (CET) &middot; OPEN TO FULL-TIME REMOTE ROLES</p>
-  <img src="portrait.jpg" alt="Gábor Váradi" width="140" height="140" style="border-radius:50%;object-fit:cover;display:block;margin:0 0 20px">
-  <h1>Gábor Váradi</h1>
-  <p class="role">Senior Software Engineer &middot; C# / Unity &middot; UI architecture, tools &amp; SDK integration</p>
-  <p class="lead">I take features from specification to live and build the systems other developers rely on: UI architecture and data binding, SDK integrations and tooling. 15+ years in software, 6+ of them in shipped mobile games at Gameloft and Fortis Games. At Gameloft, the binding layer I built between C++ game logic and the UI cut UI development time to one third. I use agentic AI in production and treat its output like any other code: reviewed, tested and profiled before it ships.</p>
-  <div class="cta">
-    <a class="btn primary" href="https://www.linkedin.com/in/varadig/" target="_blank" rel="noopener">LinkedIn profile</a>
-    <a class="btn" href="https://github.com/varadig" target="_blank" rel="noopener">GitHub profile</a>
-    <a class="btn" href="#projects">See projects</a>
-    <button class="btn" id="copyMail" type="button" data-mail="varadi.gabor@icloud.com">Copy email</button>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap"><div>
+  <a class="logo" href="#main" aria-label="Gábor Váradi, home"><svg viewBox="0 0 60 34" aria-hidden="true" focusable="false"><path d="M31 2 29.6 9H18c-4.9 0-8.6 3.6-8.6 8.2 0 4.400 3.200 7.800 8 7.800h3.2l.7-3.5H15.5l1.3-6.5h15.4L28.600 32H16.400C7.2 32 1 26 1 17.6 1 8.6 8.400 2 18.4 2Z"/><path d="M31.500 2h8.800l1.900 17.500L51 2h8L43.500 32h-8Z"/></svg></a>
+  <nav aria-label="Main"><ul>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="https://github.com/varadig" target="_blank" rel="noopener">GitHub <span class="arrow" aria-hidden="true">↗</span></a></li>
+  </ul></nav>
+</div></div></header>
+<main id="main" class="wrap">
+<section class="hero" aria-labelledby="name">
+  <div>
+    <p class="availability">Available for remote work · Hungary</p>
+    <h1 id="name">Gábor Váradi</h1>
+    <p class="title">Senior Software Engineer · C# &amp; Unity</p>
+    <p class="lead">I build mobile games, UI systems and tools that help teams ship faster.</p>
+    <div class="actions">
+      <a class="button primary" href="#contact">Get in touch</a>
+      <a class="textlink" href="https://www.linkedin.com/in/varadig/" target="_blank" rel="noopener">LinkedIn <span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
   </div>
-</header>
-
-<section id="projects">
-  <h2>Game projects</h2>
-  <p class="sub">Shipped, live mobile games from the last six years.</p>
-
-  <article class="proj">
-    <div class="meta">
-      <span><b>Role</b>Game Developer</span>
-      <span><b>Period</b>Jul 2023 &ndash; Nov 2026</span>
-      <span><b>Platforms</b>iOS, Android</span>
-      <span><b>Status</b>Live in stores</span>
-    </div>
-    <div>
-      <h3 class="ttl"><img class="icon" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6f/8f/93/6f8f934c-b0e6-d760-f9f4-0777b6d5d88f/Placeholder.mill/200x200Icon.ApSiOS01-75.jpg" alt="" onerror="this.style.display='none'">Bloom &amp; Breakfast: Merge Town</h3>
-      <p class="studio">Fortis Games &middot; fully remote, international team</p>
-      <p>A cozy merge simulation I worked on for almost 3.5 years, from early in development to live operation.</p>
-      <p><strong>Problem:</strong> a live game needs a steady flow of features while staying stable and measurable.<br>
-      <strong>What I did:</strong> owned features end to end in small cross-functional pods, from spec to live, working directly with designers and producers.<br>
-      <strong>Result:</strong> 30&ndash;40 features shipped, consistently on schedule, on top of foundational systems and tooling I built early on that saved the team a lot of development time.</p>
-      <ul>
-        <li><strong>Foundations:</strong> joined early in development and built core systems the whole game was built on</li>
-        <li><strong>Designer-driven features:</strong> made most features configurable through ScriptableObjects, so designers set up and tuned them without developer time</li>
-        <li><strong>Camera &amp; touch input:</strong> pan, zoom, pinch and drag</li>
-        <li><strong>Cross-cutting systems:</strong> evolved the UI architecture and internal tooling while the game was live</li>
-        <li><strong>Dependency injection:</strong> owned the use and fine-tuning of VContainer, including the injection flow and the optimization of lifetime scopes</li>
-        <li><strong>SDK integration:</strong> audio (Wwise), interstitial ads, analytics and local notifications</li>
-        <li><strong>Quality:</strong> cheat menu with hotkeys for debugging and QA, maintained throughout development, performance profiling and optimization, client- and server-side bug fixing</li>
-        <li><strong>Team:</strong> daily code review on GitHub, helped and coordinated other developers</li>
-        <li><strong>Agentic AI in production:</strong> Claude Code with MCP integrations (Unity, Datadog) and an in-house Node.js orchestration package; AI-generated changes reviewed and tested before merge</li>
-      </ul>
-      <ul class="tags"><li>Unity</li><li>C#</li><li>VContainer / DI</li><li>Wwise</li><li>Ads &amp; analytics</li><li>Profiling</li><li>Tooling</li><li>Input handling</li><li>ScriptableObjects</li><li>Code review</li></ul>
-      <div class="links">
-        <a href="https://apps.apple.com/hu/app/bloom-breakfast-merge-town/id6761016932" target="_blank" rel="noopener">App Store</a>
-        <a href="https://play.google.com/store/apps/details?id=com.fortisgames.mergefarmadventure" target="_blank" rel="noopener">Google Play</a>
-      </div>
-    </div>
-  <div class="shots"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bf/10/ba/bf10ba14-69e4-eeaa-1cb9-ed1a4e521feb/DM_SLScreenshots_A1_260417_MCT_EN_Img_2688x1242.png/800x370bb.jpg" alt="Bloom &amp; Breakfast screenshot 1" loading="lazy" onerror="this.style.display='none'"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/ec/3c/89ec3c8e-e272-741f-4dc7-58a7b0ae3dc8/DM_SLScreenshots_A2_260417_MCT_EN_Img_2688x1242.png/800x370bb.jpg" alt="Bloom &amp; Breakfast screenshot 2" loading="lazy" onerror="this.style.display='none'"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/43/c4/8343c4de-ea8c-0d92-a4e1-400892a61e9f/DM_SLScreenshots_A5_260417_MCT_EN_Img_2688x1242.png/800x370bb.jpg" alt="Bloom &amp; Breakfast screenshot 3" loading="lazy" onerror="this.style.display='none'"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/73/d9/7e73d967-fc40-307c-04b6-9df4bc9d63c7/DM_SLScreenshots_A6_260417_MCT_EN_Img_2688x1242.png/800x370bb.jpg" alt="Bloom &amp; Breakfast screenshot 4" loading="lazy" onerror="this.style.display='none'"></div>
-  </article>
-
-  <article class="proj">
-    <div class="meta">
-      <span><b>Role</b>Senior UI Developer</span>
-      <span><b>Period</b>2020 &ndash; 2023</span>
-      <span><b>Platforms</b>iOS</span>
-    </div>
-    <div>
-      <h3 class="ttl"><img class="icon" src="https://play-lh.googleusercontent.com/PymyHWEoej_rVc2EcV-1TWPcGsEV1fRIrbkrZXQxJ9C7OhY8DU7cmDWkd19feNjAVosHFUnMzGULCdS8KCXF9g=s128" alt="" onerror="this.style.display='none'">Dragon Mania Legends</h3>
-      <p class="studio">Gameloft Budapest &middot; iOS team</p>
-      <p><strong>Problem:</strong> UI code was static, hand-wired to the game logic, and lived in one monolithic file.<br>
-      <strong>What I built:</strong> a type-safe, data-driven binding layer between the C++ game logic and the UI. Changing the data on the C++ side was enough; the UI picked it up automatically. I also split the monolith into modular UI data.<br>
-      <strong>Result:</strong> UI development took a third of the time, and the whole team of 6&ndash;8 could work on the UI in parallel without version-control conflicts.</p>
-      <ul>
-        <li>Consulted and led the user interface design team</li>
-        <li>Developed a new UI framework and redesigned the legacy static UI code</li>
-        <li>Built the UI for new game features</li>
-      </ul>
-      <ul class="tags"><li>C++</li><li>Data binding</li><li>UI framework</li><li>Mobile</li></ul>
-      <div class="links"><a href="https://apps.apple.com/us/app/dragon-mania-legends/id882507985" target="_blank" rel="noopener">App Store</a></div>
-    </div>
-  <div class="shots"><img src="https://play-lh.googleusercontent.com/7xM3ioaTE1RoYMAjysu7ypbqcYUrFXyCCdcah9OAOaJfrPLHS7M57K2z4phSvDFGtopOJ6veLkyrbuBkmDEs=w800" alt="Dragon Mania Legends screenshot 1" loading="lazy" onerror="this.style.display='none'"><img src="https://play-lh.googleusercontent.com/tIBE-BNH6mtoEzcyGVvJ9dGrKRSku3oAB5YWjVWbf87m6Qry_RxmQDYSvaK3PFi4aQ51iiPxOPb1BYFvOejUjQ=w800" alt="Dragon Mania Legends screenshot 2" loading="lazy" onerror="this.style.display='none'"><img src="https://play-lh.googleusercontent.com/i6be7AsTsja4ktYgLMyweBidjivAD3zVa4N_FXqvreY0QyyxQKMDc9SSn3dxGSfx0kstw6MFhWBiQwNRKsnEQA=w800" alt="Dragon Mania Legends screenshot 3" loading="lazy" onerror="this.style.display='none'"></div>
-  </article>
-<p class="credit">Screenshots and icons come from the App Store and Google Play. All game artwork belongs to its respective owners.</p>
+  <div class="hero-art">
+    <img src="assets/img/island-1024.webp" srcset="assets/img/island-640.webp 640w, assets/img/island-1024.webp 1024w, assets/img/island-1536.webp 1536w" sizes="(max-width: 1023px) min(100vw, 760px), (max-width: 1440px) 50vw, 700px" width="1536" height="1024" alt="" fetchpriority="high">
+  </div>
 </section>
-
-<section id="jobwatch">
-  <h2>Open-source tools</h2>
-  <p class="sub">Two tools I designed and built in 2026: a job-search platform and a developer tool. They show how I work with AI: as a tool I direct and check, not a replacement for engineering judgment.</p>
-  <article class="proj">
-    <div class="meta">
-      <span><b>Role</b>Author</span>
-      <span><b>Year</b>2026</span>
-      <span><b>Stack</b>Python, LLM APIs, Caddy, systemd</span>
-      <span><b>Code</b>Public on GitHub</span>
-    </div>
-    <div>
-      <h3>jobwatch</h3>
-      <p><strong>Problem:</strong> postings are scattered across dozens of boards, and every application needs a tailored CV.<br>
-      <strong>What I built:</strong> a web app that collects postings from 20 sources (job boards, ATS APIs, RSS, e-mail), scores them, sends push and e-mail alerts, and generates a tailored CV and cover letter for each posting with an LLM.<br>
-      <strong>Result:</strong> a daily tool with a hosted multi-user mode, about 9,000 lines of Python and 160+ automated tests.</p>
-      <ul>
-        <li><strong>LLM integration:</strong> Claude and DeepSeek with automatic fallback, structured JSON output against a schema, token and timing logs for every call</li>
-        <li><strong>Architecture:</strong> layered (controllers, views, services, sources, repositories); a new job source is one class</li>
-        <li><strong>Multi-user hosting:</strong> a gateway with one isolated worker process per user, e-mail login codes, HTTPS deploy with Caddy and systemd</li>
-        <li><strong>How AI was used:</strong> built with Claude Code as an agentic workflow. I set the architecture and rules, review every change, and keep behaviour covered by tests</li>
-      </ul>
-      <ul class="tags"><li>Python</li><li>LLM APIs</li><li>Agentic AI</li><li>Testing</li><li>Deployment</li></ul>
-      <div class="links"><a href="https://github.com/varadig/jobwatch" target="_blank" rel="noopener">Source on GitHub</a></div>
-    </div>
-  </article>
-  <article class="proj">
-    <div class="meta">
-      <span><b>Role</b>Author</span>
-      <span><b>Year</b>2026</span>
-      <span><b>Stack</b>Go, Caddy, systemd</span>
-      <span><b>Code</b>Public on GitHub</span>
-    </div>
-    <div>
-      <h3>claudeoff</h3>
-      <p>Hands off AI coding sessions (Claude Code) between machines on the local network: a Go server with a searchable dashboard and a CLI for macOS, Windows and Linux.</p>
-      <ul>
-        <li><strong>Security by design:</strong> accepts only local-network requests, makes no outbound calls and verifies every bundle with a SHA-256 checksum</li>
-        <li><strong>Cross-platform:</strong> rewrites session paths between Windows and macOS on resume, and warns about uncommitted or unpushed changes</li>
-        <li><strong>Install:</strong> one command, with checksum-verified release binaries and a hardened systemd service; covered by Go unit tests</li>
-      </ul>
-      <ul class="tags"><li>Go</li><li>Developer tools</li><li>CLI</li><li>Security</li></ul>
-      <div class="links"><a href="https://github.com/varadig/claudeoff" target="_blank" rel="noopener">Source on GitHub</a></div>
-    </div>
-  </article>
-  <div class="ai">
-    <p style="margin:0">Agentic AI tools I use in production:</p>
+<ul class="metrics" aria-label="Professional highlights">
+  <li><b>15+</b><span>years in software</span></li>
+  <li><b>30–40</b><span>features shipped at Fortis Games</span></li>
+  <li><b>⅓</b><span>of the original UI development time at Gameloft</span></li>
+</ul>
+<section class="section first" id="work" aria-labelledby="work-h"><h2 id="work-h">Selected work</h2><div class="work"><article class="project" id="bloom">
+  <a class="cover" href="work/bloom-and-breakfast.html" tabindex="-1" aria-hidden="true"><img src="assets/img/bloom-4-640.webp" srcset="assets/img/bloom-4-640.webp 640w, assets/img/bloom-4-1280.webp 1280w, assets/img/bloom-4-1600.webp 1600w" sizes="(max-width: 760px) 100vw, (max-width: 1440px) 48vw, 660px" width="1600" height="739" alt=""></a>
+  <h3><img src="assets/img/icon-bloom.webp" width="44" height="44" alt="">Bloom &amp; Breakfast: Merge Town</h3>
+  <p class="facts"><b>Fortis Games</b><span>Game Developer</span><span>Jul 2023 – Nov 2026</span></p>
+  <p>A cozy merge simulation for iOS and Android. I worked on it for almost 3.5 years, from early in development to live operation.</p>
+  <dl>
+    <div><dt>My contribution</dt><dd>Built foundational systems early on, then owned features end to end, from specification to live, in small cross-functional pods.</dd></div>
+    <div><dt>Impact</dt><dd>30–40 features shipped, consistently on schedule, on top of foundations and tooling that saved the team a lot of development time.</dd></div>
+  </dl>
+  <ul class="tech"><li>Unity</li><li>C#</li><li>VContainer</li><li>ScriptableObjects</li><li>Wwise</li><li>Profiling</li></ul>
+  <ul class="links"><li><a href="work/bloom-and-breakfast.html">View case study<span aria-hidden="true">→</span></a></li><li><a href="https://apps.apple.com/hu/app/bloom-breakfast-merge-town/id6761016932" target="_blank" rel="noopener">App Store <span class="arrow" aria-hidden="true">↗</span></a></li><li><a href="https://play.google.com/store/apps/details?id=com.fortisgames.mergefarmadventure" target="_blank" rel="noopener">Google Play <span class="arrow" aria-hidden="true">↗</span></a></li></ul>
+</article><article class="project" id="dragon-mania">
+  <a class="cover" href="work/dragon-mania-legends.html" tabindex="-1" aria-hidden="true"><img src="assets/img/dml-1-640.webp" srcset="assets/img/dml-1-640.webp 640w, assets/img/dml-1-1280.webp 1280w, assets/img/dml-1-1600.webp 1600w" sizes="(max-width: 760px) 100vw, (max-width: 1440px) 48vw, 660px" width="1600" height="900" alt=""></a>
+  <h3><img src="assets/img/icon-dml.webp" width="44" height="44" alt="">Dragon Mania Legends</h3>
+  <p class="facts"><b>Gameloft Budapest</b><span>Senior UI Developer</span><span>2020 – 2023</span></p>
+  <p>A live mobile game. On the iOS team I worked on the user interface and the architecture behind it.</p>
+  <dl>
+    <div><dt>My contribution</dt><dd>A type-safe, data-driven binding layer between the C++ game logic and the UI, replacing static, hand-wired code.</dd></div>
+    <div><dt>Impact</dt><dd>UI development took a third of the time, and the whole team of 6–8 could work on the UI in parallel without version-control conflicts.</dd></div>
+  </dl>
+  <ul class="tech"><li>C++</li><li>Data binding</li><li>UI framework</li><li>Mobile</li></ul>
+  <ul class="links"><li><a href="work/dragon-mania-legends.html">View case study<span aria-hidden="true">→</span></a></li><li><a href="https://apps.apple.com/us/app/dragon-mania-legends/id882507985" target="_blank" rel="noopener">App Store <span class="arrow" aria-hidden="true">↗</span></a></li></ul>
+</article></div></section>
+<section class="section" id="experience" aria-labelledby="exp-h"><h2 id="exp-h">Professional experience</h2><ol class="rows"><li class="row"><div class="side">Jul 2023 – Nov 2026</div><div class="body"><h3>Fortis Games</h3><p class="muted">Game Developer · fully remote, international team</p><p>Foundational systems, end-to-end feature ownership, UI architecture, SDK integrations and internal tooling on a live mobile game. Daily code review, and helping and coordinating other developers.</p></div></li><li class="row"><div class="side">2020 – 2023</div><div class="body"><h3>Gameloft Budapest</h3><p class="muted">Senior UI Developer · iOS team</p><p>Designed and built a new UI framework and data-binding layer, redesigned legacy static UI code, built UI for new features, and consulted and led the user interface design team.</p></div></li><li class="row"><div class="side">2008 – 2020</div><div class="body"><h3>Freelance software development</h3><p class="muted">Independent consultant · 8–10 clients</p><p>More than ten years of games, mobile apps, interactive installations, digital advertising experiences and custom software, from technical specification to finished product.</p></div></li></ol></section>
+<section class="section" id="open-source" aria-labelledby="os-h"><h2 id="os-h">Open source</h2><p class="intro">Tools I designed and built in 2026. They also show how I work with AI: as a tool I direct and check, not a replacement for engineering judgment.</p><ul class="rows"><li class="row" id="jobwatch"><div class="side">Author · 2026</div><div class="body"><h3>jobwatch</h3><p>A web app that collects job postings from 20 sources (job boards, ATS APIs, RSS, e-mail), scores them, sends push and e-mail alerts, and generates a tailored CV and cover letter for each posting with an LLM.</p><details><summary>Problem, architecture and results</summary><div class="prose"><p><strong>Problem:</strong> postings are scattered across dozens of boards, and every application needs a tailored CV.</p><p><strong>Result:</strong> a daily tool with a hosted multi-user mode, about 9,000 lines of Python and 160+ automated tests.</p><ul><li><strong>LLM integration:</strong> Claude and DeepSeek with automatic fallback, structured JSON output against a schema, token and timing logs for every call</li><li><strong>Architecture:</strong> layered (controllers, views, services, sources, repositories); a new job source is one class</li><li><strong>Multi-user hosting:</strong> a gateway with one isolated worker process per user, e-mail login codes, HTTPS deploy with Caddy and systemd</li><li><strong>How AI was used:</strong> built with Claude Code as an agentic workflow. I set the architecture and rules, review every change, and keep behaviour covered by tests</li></ul></div></details><ul class="tech"><li>Python</li><li>LLM APIs</li><li>Testing</li><li>Caddy</li><li>systemd</li></ul><ul class="links"><li><a href="https://github.com/varadig/jobwatch" target="_blank" rel="noopener">Source on GitHub <span class="arrow" aria-hidden="true">↗</span></a></li></ul></div></li><li class="row" id="claudeoff"><div class="side">Author · 2026</div><div class="body"><h3>claudeoff</h3><p>Hands off AI coding sessions (Claude Code) between machines on the local network: a Go server with a searchable dashboard and a CLI for macOS, Windows and Linux.</p><details><summary>Security and cross-platform details</summary><div class="prose"><ul><li><strong>Security by design:</strong> accepts only local-network requests, makes no outbound calls and verifies every bundle with a SHA-256 checksum</li><li><strong>Cross-platform:</strong> rewrites session paths between Windows and macOS on resume, and warns about uncommitted or unpushed changes</li><li><strong>Install:</strong> one command, with checksum-verified release binaries and a hardened systemd service; covered by Go unit tests</li></ul></div></details><ul class="tech"><li>Go</li><li>CLI</li><li>Security</li><li>systemd</li></ul><ul class="links"><li><a href="https://github.com/varadig/claudeoff" target="_blank" rel="noopener">Source on GitHub <span class="arrow" aria-hidden="true">↗</span></a></li></ul></div></li><li class="row" id="pixelbeam"><div class="side">2026</div><div class="body"><h3>PixelBeam</h3><p>Copies ROMs and saves between retro handhelds and PCs over Wi-Fi or Bluetooth, and starts two-player netplay. Runs on muOS, RetroPie, Batocera, Windows and Linux, with a headless server for a NAS.</p><details><summary>Watch the demo</summary><div class="prose"><img src="assets/img/pixelbeam-demo.gif" width="640" height="480" alt="PixelBeam demo" loading="lazy"></div></details><ul class="tech"><li>Go</li><li>Retro handhelds</li></ul><ul class="links"><li><a href="https://github.com/varadig/PixelBeam" target="_blank" rel="noopener">Source on GitHub <span class="arrow" aria-hidden="true">↗</span></a></li></ul></div></li></ul></section>
+<section class="section" id="freelance" aria-labelledby="fl-h"><h2 id="fl-h">Independent and freelance projects</h2><p class="intro">I take a client’s idea, look at it with a professional eye, turn it into a technical specification and build it from the ground up to completion.</p><ul class="rows"><li class="row" id="dynamic-dungeons"><div class="side">Full-stack dev, editor and tools<br>Mac, PC</div><div class="body"><h3>Dynamic Dungeons</h3><p>A desktop toolset for role-playing game masters, three applications in one. In the Editor you build a storyline from videos and pictures, set backgrounds and PNG images, and add particle effects and audio. The Player runs the finished scenes, alongside a Manager.</p><a class="thumb wide" href="assets/img/dynamic-dungeons.webp" data-lightbox="dd"><img src="assets/img/dynamic-dungeons.webp" width="600" height="224" alt="Dynamic Dungeons banner from the project website" loading="lazy"></a><ul class="links"><li><a href="https://dynamicdungeons.com/" target="_blank" rel="noopener">dynamicdungeons.com <span class="arrow" aria-hidden="true">↗</span></a></li></ul></div></li><li class="row"><div class="side">iOS<br>2017 – present</div><div class="body"><h3>KITÁR</h3><p>Infection control system for hospitals, built as an iPad app.</p><ul class="links"><li><a href="https://apps.apple.com/hu/app/kit%C3%A1r/id1321921392" target="_blank" rel="noopener">App Store <span class="arrow" aria-hidden="true">↗</span></a></li></ul></div></li><li class="row"><div class="side">Full-stack dev</div><div class="body"><h3>Motano</h3><p>Real-time indoor location tracking based on iBeacon technology, client and server side.</p><ul class="links"><li><a href="https://atlosz.hu/mozgas-kovet-belteri-helymeghatarozo-rendszer" target="_blank" rel="noopener">Project page <span class="arrow" aria-hidden="true">↗</span></a></li></ul></div></li><li class="row"><div class="side">Mobile dev<br>iOS and Android</div><div class="body"><h3>Student Discount System</h3><p>Cross-platform app with push notifications, a QR code reader and GPS features.</p><ul class="links"><li><a href="https://atlosz.hu/diakkedvezmeny-rendszer-a" target="_blank" rel="noopener">Project page <span class="arrow" aria-hidden="true">↗</span></a></li><li><a href="https://play.google.com/store/apps/details?id=air.hu.atlosz.diak.pont" target="_blank" rel="noopener">Google Play <span class="arrow" aria-hidden="true">↗</span></a></li></ul></div></li></ul></section>
+<section class="section" id="earlier" aria-labelledby="ew-h"><h2 id="ew-h">Earlier work</h2><p class="intro">Creative technology, 2007–2015: augmented reality, interactive installations and hardware experiments.</p><ul class="rows"><li class="row"><div class="side">Car Free Day · 2013</div><div class="body"><h3>Interactive parking meter</h3><p>Visitors won a reward if they could stop exactly 1.5 m from the machine, the safe distance for a car overtaking a cyclist. Raspberry Pi, Arduino, distance sensing, Java and C++.</p><a class="thumb " href="assets/img/parking-meter.webp" data-lightbox="earlier"><img src="assets/img/parking-meter.webp" width="600" height="450" alt="Interactive parking meter on the street" loading="lazy"></a><ul class="links"><li><a href="https://arthungry.com/varadi.gabor/1342/automentes_nap_2013_interaktiv_parkolo_automata_hwsw" target="_blank" rel="noopener">Photos <span class="arrow" aria-hidden="true">↗</span></a></li></ul></div></li><li class="row"><div class="side">Telenor · 2015</div><div class="body"><h3>Telenor gesture presentation</h3><p>A gesture-controlled interactive presentation in a Telenor store.</p><a class="thumb " href="assets/img/telenor-gesture.webp" data-lightbox="earlier"><img src="assets/img/telenor-gesture.webp" width="480" height="360" alt="Visitor controlling a screen with gestures in a Telenor store" loading="lazy"></a><ul class="links"><li><a href="https://www.youtube.com/watch?v=yA-qwirVwbs" target="_blank" rel="noopener">Video <span class="arrow" aria-hidden="true">↗</span></a></li></ul></div></li><li class="row"><div class="side">Microsoft · 2013</div><div class="body"><h3>Jump to Touch</h3><p>An interactive touch installation built for Microsoft.</p><a class="thumb " href="assets/img/jump-to-touch.webp" data-lightbox="earlier"><img src="assets/img/jump-to-touch.webp" width="600" height="450" alt="Visitor jumping on a trampoline to type on the touch screen" loading="lazy"></a><ul class="links"><li><a href="https://www.behance.net/gallery/11340133/Jump-for-Touch" target="_blank" rel="noopener">Behance <span class="arrow" aria-hidden="true">↗</span></a></li></ul></div></li><li class="row"><div class="side">GE · 2013</div><div class="body"><h3>Turbine Augmented Reality</h3><p>An augmented reality presentation of a GE turbine, built in Unity with C#.</p><a class="thumb " href="assets/img/turbine-ar.webp" data-lightbox="earlier"><img src="assets/img/turbine-ar.webp" width="600" height="450" alt="3D model of the turbine" loading="lazy"></a><ul class="links"><li><a href="https://www.behance.net/gallery/11338535/Turbine-Augmented-Reality" target="_blank" rel="noopener">Behance <span class="arrow" aria-hidden="true">↗</span></a></li></ul></div></li><li class="row"><div class="side">Artalom festival · 2013</div><div class="body"><h3>Fiducial MIDI controller</h3><p>A live controller driven by fiducial markers, used for music performances.</p><ul class="links"><li><a href="https://www.behance.net/gallery/11328883/Fiducial-Midi-Controler" target="_blank" rel="noopener">Behance <span class="arrow" aria-hidden="true">↗</span></a></li><li><a href="https://www.youtube.com/watch?v=bhC64ZyhNPo" target="_blank" rel="noopener">Video <span class="arrow" aria-hidden="true">↗</span></a></li></ul></div></li><li class="row"><div class="side">Invitel · 2013</div><div class="body"><h3>Invitel touch window</h3><p>An interactive application on a touch-sensitive window foil.</p><ul class="links"><li><a href="https://www.youtube.com/watch?v=xTEn-l_jfSI" target="_blank" rel="noopener">Video <span class="arrow" aria-hidden="true">↗</span></a></li></ul></div></li><li class="row"><div class="side">Hardware · 2013</div><div class="body"><h3>Arduino &amp; Makey Makey experiments</h3><p>MusiContact, experimental music with Makey Makey, Arduino and a brain sensor (SUN Festival 2013); Soundualism, music played on logs and stones; the Logcade Arduino experiment; Cyberflower, a smoke-sensor experiment.</p><ul class="links"><li><a href="https://www.youtube.com/watch?v=8q2K0jomp90" target="_blank" rel="noopener">MusiContact <span class="arrow" aria-hidden="true">↗</span></a></li><li><a href="https://www.youtube.com/watch?v=AZGGGx3XXDU" target="_blank" rel="noopener">Soundualism <span class="arrow" aria-hidden="true">↗</span></a></li><li><a href="https://www.behance.net/gallery/11329091/Logcade" target="_blank" rel="noopener">Logcade <span class="arrow" aria-hidden="true">↗</span></a></li><li><a href="https://www.youtube.com/watch?v=ZK8_gr0tVvk" target="_blank" rel="noopener">Cyberflower <span class="arrow" aria-hidden="true">↗</span></a></li></ul></div></li></ul></section>
+<section class="section" id="skills" aria-labelledby="sk-h"><h2 id="sk-h">Technical expertise</h2><ul class="rows"><li class="row"><h3 class="side" style="color:var(--text-primary);font-size:1.0625rem">Languages</h3><p class="body">C# (primary) and .NET, C++, TypeScript / JavaScript / Node.js, Python, Go, Swift</p></li><li class="row"><h3 class="side" style="color:var(--text-primary);font-size:1.0625rem">Game development</h3><p class="body">Unity, gameplay systems, camera and touch input, ScriptableObject-driven configuration, iOS, Android, macOS, PC, AR/VR</p></li><li class="row"><h3 class="side" style="color:var(--text-primary);font-size:1.0625rem">Architecture and UI</h3><p class="body">UI architecture, data binding between game logic and UI, dependency injection (VContainer), MVC / MVVM, clean code and object-oriented design, full-stack development</p></li><li class="row"><h3 class="side" style="color:var(--text-primary);font-size:1.0625rem">Tools and pipelines</h3><p class="body">Internal tooling and custom editors, QA cheat menus, test automation, CI/CD, Git</p></li><li class="row"><h3 class="side" style="color:var(--text-primary);font-size:1.0625rem">SDK integration</h3><p class="body">Audio (Wwise), interstitial ads, analytics, local notifications</p></li><li class="row"><h3 class="side" style="color:var(--text-primary);font-size:1.0625rem">Performance and debugging</h3><p class="body">Performance profiling and optimization, client- and server-side bug fixing</p></li><li class="row"><h3 class="side" style="color:var(--text-primary);font-size:1.0625rem">Development workflow</h3><p class="body">Daily code review on GitHub; AI-assisted development with Claude Code, OpenAI Codex and GitHub Copilot, MCP integrations (Unity, Datadog), an in-house Node.js orchestration package and LLM APIs (Claude, DeepSeek), with AI output reviewed and tested before merge</p></li></ul></section>
+<section class="section" id="about" aria-labelledby="ab-h"><h2 id="ab-h">About me</h2><div class="about">
+  <img src="assets/img/portrait-480.webp" srcset="assets/img/portrait-480.webp 480w, assets/img/portrait-960.webp 800w" sizes="320px" width="800" height="800" alt="Portrait of Gábor Váradi" loading="lazy">
+  <div class="prose">
+    <p>I’m a software engineer based in Hungary with 15+ years in software, more than six of them in shipped mobile games at Gameloft and Fortis Games.</p>
+    <p>I take features from specification to live and build the systems other developers rely on: UI architecture and data binding, SDK integrations and tooling. I use agentic AI in production and treat its output like any other code: reviewed, tested and profiled before it ships.</p>
+    <h3>Outside work</h3>
     <ul>
-      <li>Claude Code, OpenAI Codex and GitHub Copilot</li>
-      <li>MCP integrations (Unity, Datadog and others)</li>
-      <li>An in-house Node.js-based AI orchestration package</li>
+      <li><strong>Retro computing and gaming:</strong> collecting, repairing and exhibiting vintage machines (Amiga, C64, ZX Spectrum, Atari, Macintosh), vintage ThinkPads, and classic consoles and handhelds (Game Boy Color, PSP, DSi, Wii, Xbox 360, PS1/PS2).</li>
+      <li><strong>CrossFit</strong>, trained regularly.</li>
+      <li><strong>Drums.</strong></li>
     </ul>
   </div>
-</section>
-
-<section id="freelance">
-  <h2>Freelance: from idea to shipped product</h2>
-  <p class="sub">Independent consultant, 2008 &ndash; 2020, with 8&ndash;10 clients, including long-term ones (KIT&Aacute;R, 2017 &ndash; present).</p>
-  <p style="max-width:62ch;margin:0 0 24px">I take a client's idea, look at it with a professional eye, turn it into a technical specification and build it from the ground up to completion.</p>
-  <article class="proj">
-    <div class="meta">
-      <span><b>Role</b>Full-stack dev, editor and tools</span>
-      <span><b>Period</b>Freelance</span>
-      <span><b>Platforms</b>Mac, PC</span>
-    </div>
-    <div>
-      <h3>Dynamic Dungeons</h3>
-      <p class="studio">Desktop toolset for role-playing game masters</p>
-      <p>A three-in-one desktop application with an Editor, a Player and a Manager.</p>
-      <ul>
-        <li>In the Editor you build a storyline from videos and pictures</li>
-        <li>Set backgrounds and PNG images, and add particle effects and audio files</li>
-        <li>The Player runs the finished scenes</li>
-      </ul>
-      <ul class="tags"><li>Editor tooling</li><li>Particle effects</li><li>Audio</li><li>Desktop</li></ul>
-      <div class="links"><a href="https://dynamicdungeons.com/" target="_blank" rel="noopener">dynamicdungeons.com</a></div>
-    </div>
-  <div class="shots"><img src="https://dynamicdungeons.com/wp-content/uploads/2025/03/banner-image-1.jpg" alt="Dynamic Dungeons screenshot 1" loading="lazy" onerror="this.style.display='none'"></div>
-  </article>
-  <p class="credit">Screenshot from the Dynamic Dungeons website.</p>
-</section>
-
-<section id="other">
-  <h2>Other projects</h2>
-  <p class="sub">From more than ten years of freelance work on games, mobile apps, interactive installations, digital advertising experiences and custom software.</p>
-  <div class="small">
-    <div class="card">
-      <h3>PixelBeam</h3>
-      <p class="r">Retro handhelds &middot; Go &middot; 2026</p>
-      <p>Copies ROMs and saves between retro handhelds and PCs over Wi-Fi or Bluetooth, and starts two-player netplay. Runs on muOS, RetroPie, Batocera, Windows and Linux, with a headless server for a NAS.</p>
-      <img src="https://raw.githubusercontent.com/varadig/PixelBeam/main/packaging/art/demo.gif" alt="PixelBeam demo" loading="lazy" style="width:100%;height:auto;margin-bottom:8px">
-      <a href="https://github.com/varadig/PixelBeam" target="_blank" rel="noopener">Source on GitHub</a>
-    </div>
-    <div class="card">
-      <h3>KITÁR</h3>
-      <p class="r">iOS &middot; 2017 &ndash; present</p>
-      <p>Infection control system for hospitals, built as an iPad app.</p>
-      <a href="https://apps.apple.com/hu/app/kit%C3%A1r/id1321921392" target="_blank" rel="noopener">App Store</a>
-    </div>
-    <div class="card">
-      <h3>Motano</h3>
-      <p class="r">Full-stack dev</p>
-      <p>Real-time indoor location tracking based on iBeacon technology, client and server side.</p>
-      <a href="https://atlosz.hu/mozgas-kovet-belteri-helymeghatarozo-rendszer" target="_blank" rel="noopener">Project page</a>
-    </div>
-    <div class="card">
-      <h3>Student Discount System</h3>
-      <p class="r">Mobile dev &middot; iOS and Android</p>
-      <p>Cross-platform app with push notifications, a QR code reader and GPS features.</p>
-      <a href="https://atlosz.hu/diakkedvezmeny-rendszer-a" target="_blank" rel="noopener">Project page</a> &middot; <a href="https://play.google.com/store/apps/details?id=air.hu.atlosz.diak.pont" target="_blank" rel="noopener">Google Play</a>
-    </div>
+</div></section>
+<section class="section contact" id="contact" aria-labelledby="ct-h"><h2 id="ct-h">Contact</h2>
+  <p>Open to full-time remote opportunities: Senior Software Engineer (C# / .NET) and Senior Unity / C# roles, including tools, SDK and platform work, in games and beyond.</p>
+  <div class="actions">
+    <a class="button primary" href="mailto:varadi.gabor@icloud.com">Email me</a>
+    <button class="button" id="copy-email" type="button" data-mail="varadi.gabor@icloud.com" hidden>Copy email address</button>
+    <a class="button" href="https://www.linkedin.com/in/varadig/" target="_blank" rel="noopener">LinkedIn <span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="button" href="https://github.com/varadig" target="_blank" rel="noopener">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
   </div>
+  <p class="address" style="font-size:1rem;margin-bottom:0">varadi.gabor@icloud.com</p>
+  <p class="status" id="copy-status" role="status" style="font-size:.9375rem;margin:0"></p>
 </section>
-
-<section id="earlier">
-  <h2>Earlier work</h2>
-  <p class="sub">Creative technology, 2007&ndash;2015: augmented reality, interactive installations and hardware experiments.</p>
-  <div class="small">
-    <div class="card">
-      <img src="img/parking-meter.jpg" alt="Interactive parking meter on the street" loading="lazy" style="object-position:top">
-      <h3>Interactive parking meter</h3>
-      <p class="r">Hardware &amp; software &middot; Car Free Day 2013</p>
-      <p>Visitors won a reward if they could stop exactly 1.5 m from the machine, the safe distance for a car overtaking a cyclist. Raspberry Pi, Arduino, distance sensing, Java and C++.</p>
-      <a href="https://arthungry.com/varadi.gabor/1342/automentes_nap_2013_interaktiv_parkolo_automata_hwsw" target="_blank" rel="noopener">Photos</a>
-    </div>
-    <div class="card">
-      <img src="img/telenor-gesture.jpg" alt="Visitor controlling a screen with gestures in a Telenor store" loading="lazy">
-      <h3>Telenor gesture presentation</h3>
-      <p class="r">Interactive presentation &middot; Telenor &middot; 2015</p>
-      <p>A gesture-controlled interactive presentation in a Telenor store.</p>
-      <a href="https://www.youtube.com/watch?v=yA-qwirVwbs" target="_blank" rel="noopener">Video</a>
-    </div>
-    <div class="card">
-      <img src="img/jump-to-touch.jpg" alt="Visitor jumping on a trampoline to type on the touch screen" loading="lazy">
-      <h3>Jump to Touch</h3>
-      <p class="r">Interactive installation &middot; Microsoft &middot; 2013</p>
-      <p>An interactive touch installation built for Microsoft.</p>
-      <a href="https://www.behance.net/gallery/11340133/Jump-for-Touch" target="_blank" rel="noopener">Behance</a>
-    </div>
-    <div class="card">
-      <img src="img/turbine-ar.jpg" alt="3D model of the turbine" loading="lazy">
-      <h3>Turbine Augmented Reality</h3>
-      <p class="r">Augmented reality &middot; GE &middot; 2013</p>
-      <p>An augmented reality presentation of a GE turbine, built in Unity with C#.</p>
-      <a href="https://www.behance.net/gallery/11338535/Turbine-Augmented-Reality" target="_blank" rel="noopener">Behance</a>
-    </div>
-    <div class="card">
-      <h3>Fiducial MIDI controller</h3>
-      <p class="r">Live music performance &middot; Artalom festival &middot; 2013</p>
-      <p>A live controller driven by fiducial markers, used for music performances.</p>
-      <a href="https://www.behance.net/gallery/11328883/Fiducial-Midi-Controler" target="_blank" rel="noopener">Behance</a> &middot; <a href="https://www.youtube.com/watch?v=bhC64ZyhNPo" target="_blank" rel="noopener">Video</a>
-    </div>
-    <div class="card">
-      <h3>Invitel touch window</h3>
-      <p class="r">Interactive installation &middot; touch foil &middot; 2013</p>
-      <p>An interactive application on a touch-sensitive window foil.</p>
-      <a href="https://www.youtube.com/watch?v=xTEn-l_jfSI" target="_blank" rel="noopener">Video</a>
-    </div>
-    <div class="card">
-      <h3>Arduino &amp; Makey Makey experiments</h3>
-      <p class="r">Hardware &middot; sound &middot; sensors &middot; 2013</p>
-      <p>MusiContact, experimental music with Makey Makey, Arduino and a brain sensor (SUN Festival 2013); Soundualism, music played on logs and stones; the Logcade Arduino experiment; Cyberflower, a smoke-sensor experiment.</p>
-      <a href="https://www.youtube.com/watch?v=8q2K0jomp90" target="_blank" rel="noopener">MusiContact</a> &middot; <a href="https://www.youtube.com/watch?v=AZGGGx3XXDU" target="_blank" rel="noopener">Soundualism</a> &middot; <a href="https://www.behance.net/gallery/11329091/Logcade" target="_blank" rel="noopener">Logcade</a> &middot; <a href="https://www.youtube.com/watch?v=ZK8_gr0tVvk" target="_blank" rel="noopener">Cyberflower</a>
-    </div>
-  </div>
-</section>
-
-<section id="skills">
-  <h2>Technical skills</h2>
-  <div class="skills" style="margin-top:20px">
-    <div><h3>Languages</h3><ul><li>C# (primary), .NET, Unity</li><li>C++</li><li>TypeScript / JavaScript / Node.js</li><li>Python, Go</li><li>Swift</li></ul></div>
-    <div><h3>Game systems</h3><ul><li>Gameplay systems</li><li>UI architecture</li><li>Data binding between game logic and UI</li><li>Audio integration (Wwise)</li><li>Ads and analytics SDKs</li><li>Local notifications</li></ul></div>
-    <div><h3>Engineering</h3><ul><li>Clean code, object-oriented design</li><li>MVC / MVVM</li><li>Dependency injection (VContainer)</li><li>Test automation</li><li>Internal tooling, custom editors</li><li>CI/CD, Git</li><li>Performance profiling</li><li>Full-stack development</li></ul></div>
-    <div><h3>Platforms</h3><ul><li>iOS, Android</li><li>macOS, PC</li><li>AR/VR</li></ul></div>
-    <div><h3>AI-assisted development</h3><ul><li>Claude Code, Codex, Copilot</li><li>MCP integrations</li><li>LLM APIs (Claude, DeepSeek)</li><li>Reviewing and testing AI-generated code</li></ul></div>
-  </div>
-</section>
-
-<section id="outside">
-  <h2>Outside work</h2>
-  <ul style="margin-top:14px">
-    <li><strong>Retro computing &amp; gaming:</strong> collecting, repairing and exhibiting vintage machines (Amiga, C64, ZX Spectrum, Atari, Macintosh), vintage ThinkPads, and classic consoles and handhelds (Game Boy Color, PSP, DSi, Wii, Xbox 360, PS1/PS2).</li>
-    <li><strong>CrossFit</strong>, trained regularly.</li>
-    <li><strong>Drums.</strong></li>
-  </ul>
-</section>
-
-<footer id="contact">
-  <h2 style="font-size:22px">Get in touch</h2>
-  <p style="margin:6px 0 16px">Looking for Senior Software Engineer (C# / .NET) and Senior Unity / C# roles, including tools, SDK and platform work, in games and beyond. Fully remote, full-time, CET time zone.</p>
-  <div class="contact">
-    <span>varadi.gabor@icloud.com</span>
-    <a href="https://www.linkedin.com/in/varadig/" target="_blank" rel="noopener">linkedin.com/in/varadig</a>
-    <a href="https://github.com/varadig" target="_blank" rel="noopener">github.com/varadig</a>
-  </div>
-</footer>
-
-</div>
-<script>
-(function(){
-  var links=[].slice.call(document.querySelectorAll('.toc a[href^="#"]'));
-  var shown=null;
-  function spy(){
-    var current=null;
-    links.forEach(function(a){
-      if(document.querySelector(a.hash).getBoundingClientRect().top<=window.innerHeight*0.3) current=a;
-    });
-    // the last sections are too short to ever reach the threshold
-    if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2) current=links[links.length-1];
-    links.forEach(function(a){
-      if(a===current) a.setAttribute('aria-current','location'); else a.removeAttribute('aria-current');
-    });
-    // only on change, so it does not fight a manual swipe of the menu
-    if(current!==shown){
-      shown=current;
-      var nav=document.querySelector('.toc');
-      nav.scrollLeft=current?current.offsetLeft-(nav.clientWidth-current.offsetWidth)/2:0;
-    }
-  }
-  window.addEventListener('scroll',spy,{passive:true});
-  window.addEventListener('resize',spy);
-  spy();
-})();
-(function(){
-  var b=document.getElementById('copyMail');
-  if(!b) return;
-  b.addEventListener('click',function(){
-    var done=function(t){b.textContent=t;setTimeout(function(){b.textContent='Copy email';},2000);};
-    try{
-      navigator.clipboard.writeText(b.getAttribute('data-mail')).then(function(){done('Copied');},function(){done('varadi.gabor@icloud.com');});
-    }catch(e){done('varadi.gabor@icloud.com');}
-  });
-})();
-</script>
+</main>
+<footer class="site-footer"><div class="wrap"><div>
+  <span>Gábor Váradi · Senior Software Engineer · Hungary (CET)</span>
+  <span>Game screenshots and icons come from the App Store and Google Play. All game artwork belongs to its respective owners.</span>
+</div></div></footer>
 </body>
 </html>

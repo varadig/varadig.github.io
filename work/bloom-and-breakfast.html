@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bloom &amp; Breakfast: Merge Town — case study | Gábor Váradi</title>
+<meta name="description" content="Case study: end-to-end feature ownership, VContainer, UI architecture and tooling on Bloom &amp; Breakfast: Merge Town at Fortis Games.">
+<link rel="canonical" href="https://varadig.github.io/work/bloom-and-breakfast.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bloom &amp; Breakfast: Merge Town — case study | Gábor Váradi">
+<meta property="og:description" content="Case study: end-to-end feature ownership, VContainer, UI architecture and tooling on Bloom &amp; Breakfast: Merge Town at Fortis Games.">
+<meta property="og:url" content="https://varadig.github.io/work/bloom-and-breakfast.html">
+<meta property="og:image" content="https://varadig.github.io/assets/img/bloom-1-1280.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FAF8F1">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap"><div>
+  <a class="logo" href="../index.html" aria-label="Gábor Váradi, home"><svg viewBox="0 0 60 34" aria-hidden="true" focusable="false"><path d="M31 2 29.6 9H18c-4.9 0-8.6 3.6-8.6 8.2 0 4.400 3.200 7.800 8 7.800h3.2l.7-3.5H15.5l1.3-6.5h15.4L28.600 32H16.400C7.2 32 1 26 1 17.6 1 8.6 8.400 2 18.4 2Z"/><path d="M31.500 2h8.800l1.900 17.500L51 2h8L43.500 32h-8Z"/></svg></a>
+  <nav aria-label="Main"><ul>
+    <li><a href="../index.html#work">Work</a></li>
+    <li><a href="../index.html#skills">Skills</a></li>
+    <li><a href="../index.html#contact">Contact</a></li>
+    <li><a href="https://github.com/varadig" target="_blank" rel="noopener">GitHub <span class="arrow" aria-hidden="true">↗</span></a></li>
+  </ul></nav>
+</div></div></header>
+<main id="main" class="wrap">
+<div class="case-head"><a class="textlink" href="../index.html#work"><span aria-hidden="true">←</span> Selected work</a><h1>Bloom &amp; Breakfast: Merge Town</h1><p class="facts"><b>Fortis Games</b><span>Game Developer</span><span>Jul 2023 – Nov 2026</span><span>iOS, Android</span><span>Live in stores</span></p></div><img class="case-cover" src="../assets/img/bloom-1-1280.webp" srcset="../assets/img/bloom-1-640.webp 640w, ../assets/img/bloom-1-1280.webp 1280w, ../assets/img/bloom-1-1600.webp 1600w" sizes="(max-width: 1440px) 93vw, 1328px" width="1600" height="739" alt="Bloom &amp; Breakfast promotional screenshot" fetchpriority="high"><div class="case"><section><h2>Overview</h2><div class="prose"><p>A cozy merge simulation I worked on for almost 3.5 years, from early in development to live operation, in a fully remote, international team.</p></div></section><section><h2>My role</h2><div class="prose"><p>I owned features end to end in small cross-functional pods, from specification to live, working directly with designers and producers. I reviewed code daily on GitHub and helped and coordinated other developers.</p></div></section><section><h2>Technical challenges</h2><div class="prose"><p>A live game needs a steady flow of features while staying stable and measurable. The UI architecture and internal tooling had to evolve while the game was live.</p></div></section><section><h2>What I built</h2><div class="prose"><ul><li><strong>Foundations:</strong> joined early in development and built core systems the whole game was built on</li><li><strong>Camera and touch input:</strong> pan, zoom, pinch and drag</li><li><strong>SDK integration:</strong> audio (Wwise), interstitial ads, analytics and local notifications</li><li><strong>Internal development and QA tooling:</strong> a cheat menu with hotkeys, maintained throughout development</li></ul></div></section><section><h2>Engineering decisions</h2><div class="prose"><ul><li><strong>Designer-driven features:</strong> made most features configurable through ScriptableObjects, so designers set up and tuned them without developer time</li><li><strong>Dependency injection:</strong> owned the use and fine-tuning of VContainer, including the injection flow and the optimization of lifetime scopes</li><li><strong>UI architecture:</strong> evolved it, together with internal tooling, while the game was live</li><li><strong>Quality:</strong> performance profiling and optimization, client- and server-side bug fixing, daily code review</li><li><strong>AI-assisted workflows:</strong> Claude Code with MCP integrations (Unity, Datadog) and an in-house Node.js orchestration package; AI-generated changes reviewed and tested before merge</li></ul></div></section><section><h2>Results</h2><div class="prose"><p>30–40 features shipped, consistently on schedule, on top of foundational systems and tooling I built early on that saved the team a lot of development time.</p></div></section><section><h2>Technology stack</h2><div class="prose"><ul class="tech"><li>Unity</li><li>C#</li><li>VContainer</li><li>ScriptableObjects</li><li>Wwise</li><li>Ads and analytics SDKs</li><li>Local notifications</li><li>Profiling</li><li>GitHub</li></ul></div></section><section><h2>Screenshot gallery</h2><div class=""><ul class="gallery"><li><a href="../assets/img/bloom-1-1600.webp" data-lightbox="bloom"><img src="../assets/img/bloom-1-640.webp" srcset="../assets/img/bloom-1-640.webp 640w, ../assets/img/bloom-1-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 40vw" width="1600" height="739" alt="Bloom &amp; Breakfast screenshot 1" loading="lazy"></a></li><li><a href="../assets/img/bloom-2-1600.webp" data-lightbox="bloom"><img src="../assets/img/bloom-2-640.webp" srcset="../assets/img/bloom-2-640.webp 640w, ../assets/img/bloom-2-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 40vw" width="1600" height="739" alt="Bloom &amp; Breakfast screenshot 2" loading="lazy"></a></li><li><a href="../assets/img/bloom-3-1600.webp" data-lightbox="bloom"><img src="../assets/img/bloom-3-640.webp" srcset="../assets/img/bloom-3-640.webp 640w, ../assets/img/bloom-3-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 40vw" width="1600" height="739" alt="Bloom &amp; Breakfast screenshot 3" loading="lazy"></a></li><li><a href="../assets/img/bloom-4-1600.webp" data-lightbox="bloom"><img src="../assets/img/bloom-4-640.webp" srcset="../assets/img/bloom-4-640.webp 640w, ../assets/img/bloom-4-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 40vw" width="1600" height="739" alt="Bloom &amp; Breakfast screenshot 4" loading="lazy"></a></li></ul></div></section><section><h2>External links</h2><div class="prose"><ul class="links"><li><a href="https://apps.apple.com/hu/app/bloom-breakfast-merge-town/id6761016932" target="_blank" rel="noopener">App Store <span class="arrow" aria-hidden="true">↗</span></a></li><li><a href="https://play.google.com/store/apps/details?id=com.fortisgames.mergefarmadventure" target="_blank" rel="noopener">Google Play <span class="arrow" aria-hidden="true">↗</span></a></li></ul></div></section><section><h2>Next</h2><div><a class="textlink" href="dragon-mania-legends.html">Dragon Mania Legends <span aria-hidden="true">→</span></a></div></section></div>
+</main>
+<footer class="site-footer"><div class="wrap"><div>
+  <span>Gábor Váradi · Senior Software Engineer · Hungary (CET)</span>
+  <span>Game screenshots and icons come from the App Store and Google Play. All game artwork belongs to its respective owners.</span>
+</div></div></footer>
+</body>
+</html>
